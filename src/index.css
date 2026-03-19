@@ -1,0 +1,7 @@
+body {
+     margin: 0; 
+     font-family: system-ui, sans-serif; 
+     background: #292dff;
+      color: #000000; }
+#root { min-height: 100vh; }
+
